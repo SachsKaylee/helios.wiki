@@ -54,7 +54,7 @@ Once this is done Helios and been fully compiled and is ready to run. Helios can
 $ npm run start
 ```
 
-This command may take a few minutes on first startup. If you want't already done so while compiling, this might be a good time to get a coffee.
+This command may take a few minutes on first startup. If you haven't already done so while compiling, this might be a good time to get a coffee.
 
 Ideally, you will want to set this command up to be executed at system start.
 
