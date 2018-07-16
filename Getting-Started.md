@@ -6,6 +6,8 @@ If you are on Windows, make sure to also add them to your `PATH`.
 
 We need git to clone this repository and node.js to actually run the Helios server, since it's written in JavaScript.
 
+You'll also need to install [[MongoDB|https://www.mongodb.com/]]. A more detailed tutorial on setting up MongoDB for Helios will follow. (Help Wanted! - Both in implementing MongoDB configuration as well as writing.)
+
 ## I've installed them - Let's go!
 
 Great, let's first clone the repository.
@@ -22,3 +24,34 @@ Why do we need the source code if we 'just' want to use Helios?_ Due to the way 
 ## So, how do I edit these configuration files then?
 
 Helios has two configuration files: The file for the server, and the file for the client(=browser). 
+
+Let's start with the [[client configuration|Client-Configuration]] since it's the flashier one. And once that's set up let's get into the meaty stuff and adjust the [[server configuration|Server-Configuration]].
+
+## Done! How do I compile and start Helios?
+
+First make sure that you really adjusted the configuration files. Helios **will not work** with the default configuration in a production environment.
+
+By now Helios should be moved to the machine you actually want to run it from.
+Now run the following command to install all third party code Helios depends on.
+
+```
+$ npm install
+```
+
+Depending on your connection this might take a while. Don't be alarmed by an error regarding `node-gyp` and `python`. These errors are expected on some platforms and as long as the compile command later works non concerning.
+
+Now we are ready to compile.
+
+```
+$ npm run build
+```
+
+This will compile Helios. This process can take several minutes on weaker machines.
+
+Once this is done Helios and been fully compiled and is ready to run. Helios can now be started using the following command:
+
+```
+$ npm run start
+```
+
+Ideally, you will want to set this command up to be executed at system start.
