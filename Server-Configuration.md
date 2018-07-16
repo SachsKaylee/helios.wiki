@@ -100,6 +100,15 @@ This allows you to configure your MongoDB connection. If you installed MongoDB w
 
 If you need specialized behavior you can also tweak the `options`. See the [[Mongoose Documentation|https://mongoosejs.com/docs/connections.html#options]] for details on available options.
 
+## agreeGreenlockTos
+
+```js
+agreeGreenlockTos: false
+```
+Greenlock's(The library we use to create your SSL certificate) license requires you to manually confirm that you agree to its TOS. If you do, set this to `agreeGreenlockTos: true`.
+
+You do not need to agree to this if you do not use `certs: "lets-encrypt"`.
+
 ## client
 
 ```js
