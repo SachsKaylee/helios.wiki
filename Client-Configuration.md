@@ -85,3 +85,11 @@ maxAvatarSize: 200 * 1024
 ```
 
 A rather specific setting, that allows you to set the max file size of the user avatars your visitors may upload. Depending on your disc space you may want to set this value to a higher or lower value, or leave it at the default 200KiB.
+
+## postsPerPage
+
+```js
+postsPerPage: 10
+```
+
+The amount of posts that are displayed per page. Set this value to a lower value to either save bandwidth or if your posts tend to be very long. Or increase it if you think that the default is too low.
