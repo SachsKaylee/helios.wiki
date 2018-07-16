@@ -87,6 +87,19 @@ If you don't care about your users getting a big red warning sign that says "KEE
 
 If you do care(you should!) made sure to have a valid private key and certificate for the server ready and imported on all client machines. Then copy the key to `/src/config/key.pem` and the certificate to `/src/config/server.crt`. Finally set `allowUnsigned: fase` and you are set.
 
+## db
+
+```js
+db: {
+  uris: "mongodb://localhost/helios",
+  options: {}
+}
+```
+
+This allows you to configure your MongoDB connection. If you installed MongoDB with its default configuration this has a high chance of working out of the box. If you have enabled authentication for your database have a look at the documentation on how the `uris`should look like: [[Mongoose Documentation|https://mongoosejs.com/docs/connections.html#connections]]
+
+If you need specialized behavior you can also tweak the `options`. See the [[Mongoose Documentation|https://mongoosejs.com/docs/connections.html#options]] for details on available options.
+
 ## client
 
 ```js
