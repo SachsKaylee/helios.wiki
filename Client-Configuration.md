@@ -1,1 +1,87 @@
-Yo.
+# The Helios Client-Side configuration file.
+
+This configuration file can be found under `/src/config/client.js`. If you are following along with the Getting Started tutorial simply go ahead and type this:
+
+```
+$ code src/config/client.js
+```
+
+This will fire up [Visual Studio Code](https://code.visualstudio.com/) and let you edit the configuration file. 
+
+Let's go through all available options. It's important that you actually look through all of them, since your website **will not work** if you do not adjust some of them.
+
+## title
+
+```js
+title: "Helios"
+```
+
+This is the title of your website. Try to enter a short name here since it will be inserted all over the place.
+
+## description
+
+```js
+description: "A minimalistic CMS using Node.js and React."
+```
+
+Since I told you to keep it short on the title, this is where you can go wild(Well, not too wild, try not to go over 250 characters). Tell a story what your website is about.
+
+## topics
+
+```js
+topics: ["helios", "cms", "react", "node.js"]
+```
+
+Some nice keywords for Search Engines. Don't try to fool them, they are quite clever.
+
+## domains
+
+```js
+domains: ["localhost"]
+```
+
+The first really, really important option. Pay attention here!
+
+This list of domains are the domains your website is hosted on. The first domain is your primary domain(=the one links should use). No worries if you only have one domain to enter here, that's probably the most common case.
+
+### Internet Websites
+
+Now, the next important thing with these domains is that **if** your website is facing the internet this *address must actually resolve to your website*. This is required in order to correctly generate a SSL certificate for your website.
+
+### Intranet Websites
+
+**If** you website does not face the internet you need to manually issue a certificate and make sure that the *domain entered here matches the one the certificate has been issued to*. Afterwards you need to import the certificate on all computers accessing the website(AD Group Policy, etc...).
+
+## port
+
+```js
+port: {
+  http: 80,
+  https: 443
+}
+```
+
+If you want to/need to use non standard ports you can adjust them here. I recommend leaving them at their default values unless you have a good reason not to.
+
+Keep in mind that although we have specified a port for HTTP all the HTTP server does is redirect to the HTTPS server. If you want to disable the HTTP server entirely, set `http: false`.
+
+## locale
+
+```js
+locale: require("../locale/en")
+```
+
+This setting allows you to set the language of your website. Simply replace `en` with the language of your choice. Currently the following languages are supported:
+
+* en - English
+* de - German
+
+If you want to help translate Helios into your language take a look at [Translating Helios](../Translating-Helios).
+
+## maxAvatarSize
+
+```js
+maxAvatarSize: 200 * 1024
+```
+
+A rather specific setting, that allows you to set the max file size of the user avatars your visitors may upload. Depending on your disc space you may want to set this value to a higher or lower value, or leave it at the default 200KiB.
