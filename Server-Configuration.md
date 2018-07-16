@@ -85,7 +85,7 @@ Sometimes a webite cannot be made avilable in the internet though(internal compa
 
 If you don't care about your users getting a big red warning sign that says "KEEP OUT" every time they visit the website you can just use the above and be done with it.
 
-If you do care(you should!) made sure to have a valid private key and certificate for the server ready and imported on all client machines. Then copy the key to `/src/config/key.pem` and the certificate to `/src/config/server.crt`. Finally set `allowUnsigned: fase` and you are set.
+If you do care(you should!) make sure to have a valid private key and certificate for the server ready and imported on all client machines. Then copy the key to `/src/config/key.pem` and the certificate to `/src/config/server.crt`. Finally set `allowUnsigned: fase` and you are set.
 
 ## db
 
