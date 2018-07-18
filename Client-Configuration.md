@@ -93,3 +93,11 @@ postsPerPage: 10
 ```
 
 The amount of posts that are displayed per page. Set this value to a lower value to either save bandwidth or if your posts tend to be very long. Or increase it if you think that the default is too low.
+
+## postsPerAboutPage
+
+```js
+postsPerAboutPage: 3
+```
+
+The amount of latest posts that are displayed on each user's about page. If is typically not required to show a large amount of posts here since they only really serve as an excerpt of this user's content. But feel free to adjust this value to your liking.
