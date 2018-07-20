@@ -54,6 +54,8 @@ $ npm run start
 
 This command may take a few minutes on first startup. If you haven't already done so while compiling, this might be a good time to get a coffee.
 
+Keep in mind that if you use `certs: "lets-encrypt"` getting your SLL certificates may **take up to 15 minutes**. This means that your first server startup may take a really long time. 
+
 Ideally, you will want to set this command up to be executed at system start.
 
 Helios is now up and running.
