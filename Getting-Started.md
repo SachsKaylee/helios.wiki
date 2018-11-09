@@ -49,7 +49,7 @@ This will compile Helios. This process can take several minutes on weaker machin
 Once this is done Helios and been fully compiled and is ready to run. Helios can now be started using the following command:
 
 ```
-$ npm run start
+$ sudo npm run start
 ```
 
 This command may take a few minutes on first startup. If you haven't already done so while compiling, this might be a good time to get a coffee.
