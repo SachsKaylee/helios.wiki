@@ -1,8 +1,9 @@
 # The Helios Client-Side configuration file.
 
-This configuration file can be found under `/src/config/client.js`. If you are following along with the Getting Started tutorial simply go ahead and type this:
+This configuration file can be found under `/src/config/client.js`(Does not exist by default, but `/src/config/client.example.js` can be copied as a good starting point). If you are following along with the Getting Started tutorial simply go ahead and type this:
 
 ```
+$ cp src/config/client.example.js src/config/client.js
 $ code src/config/client.js
 ```
 
@@ -37,7 +38,7 @@ Some nice keywords for Search Engines. Don't try to fool them, they are quite cl
 ## domains
 
 ```js
-domains: ["localhost"]
+domains: ["example.com", "www.example.com"]
 ```
 
 The first really, really important option. Pay attention here!
@@ -63,7 +64,7 @@ port: {
 
 If you want to/need to use non standard ports you can adjust them here. I recommend leaving them at their default values unless you have a good reason not to.
 
-Keep in mind that although we have specified a port for HTTP all the HTTP server does is redirect to the HTTPS server. If you want to disable the HTTP server entirely, set `http: false`.
+Keep in mind that although we have specified a port for HTTP all the HTTP server does is redirect to the HTTPS server. If you want to disable the HTTP server entirely, set `http: null`.
 
 ## locale
 
