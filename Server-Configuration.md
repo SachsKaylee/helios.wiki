@@ -1,8 +1,9 @@
 # The Helios Server-Side configuration file.
 
-This configuration file can be found under `/src/config/server.js`. If you are following along with the Getting Started tutorial simply go ahead and type this:
+This configuration file can be found under `/src/config/server.js`(Does not exist by default, but /src/config/server.example.js can be copied as a good starting point). If you are following along with the Getting Started tutorial simply go ahead and type this:
 
 ```
+$ cp src/config/server.example.js src/config/server.js
 $ code src/config/server.js
 ```
 
@@ -35,10 +36,10 @@ It may be a good idea to change this every month. However keep in mind that chan
 ## webmasterMail
 
 ```js
-webmasterMail: "sonstiges@patrick-sachs.de"
+webmasterMail: "webmaster@example.com"
 ```
 
-Your E-Mail. **No, your E-Mail isn't my E-Mail**. You won't get a SSL certificate without a valid mail. This is also the mail people yell at if something broke.
+Your E-Mail. **No, your E-Mail isn't my E-Mail**. You may not get a SSL certificate without a valid mail. This is also the mail people yell at if something broke.
 
 ## defaultUser
 
@@ -64,7 +65,7 @@ Sounds super techy, but this is simply how large a single request to your websit
 ### Internet
 
 ```js
-certs: "lets-encrypt"
+certs: "letsEncrypt"
 ```
 
 Oookay, this is where all the encryption fun is. If your website is facing the internet, you have specified valid `domains` in the [client configuration](../Client-Configuration) and your `webmasterMail` is correct you can simply leave this at it's default value and never worry about SSL certificates. 
@@ -85,7 +86,7 @@ Sometimes a webite cannot be made avilable in the internet though(internal compa
 
 If you don't care about your users getting a big red warning sign that says "KEEP OUT" every time they visit the website you can just use the above and be done with it.
 
-If you do care(you should!) make sure to have a valid private key and certificate for the server ready and imported on all client machines. Then copy the key to `/src/config/key.pem` and the certificate to `/src/config/server.crt`. Finally set `allowUnsigned: fase` and you are set.
+If you do care(you should!) make sure to have a valid private key and certificate for the server ready(pem, base64 format) and the certificate imported on all client machines. Then copy the key to `/src/config/key.pem` and the certificate to `/src/config/server.crt`. Finally set `allowUnsigned: false` and you are set.
 
 ## db
 
@@ -107,7 +108,7 @@ agreeGreenlockTos: false
 ```
 Greenlock's(The library we use to create your SSL certificate) license requires you to manually confirm that you agree to its TOS. If you do, set this to `agreeGreenlockTos: true`.
 
-You do not need to agree to this if you do not use `certs: "lets-encrypt"`.
+You do not need to agree to this if you do not use `certs: "letsEncrypt"`.
 
 ## client
 
@@ -115,6 +116,6 @@ You do not need to agree to this if you do not use `certs: "lets-encrypt"`.
 client
 ```
 
-The server can also access the client configuration. However the client cannot access the server configuration, so all your secrets are safe with Helios. (This sounds rather creepy if you write it.)
+The server can also access the client configuration. However the client cannot access the server configuration, so all your secrets are safe with Helios. (This sounds rather creepy, I know.)
 
 Don't change this by the way unless you want to get *REALLY fancy*.
