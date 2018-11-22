@@ -69,3 +69,25 @@ mkdir /home/db/mongodb
 ```
 
 Make sure the user db owns the directory on .conf file!
+
+## Setting up helios
+
+Create a new user called "helios" and log into it.
+
+```sh
+adduser helios
+```
+
+Then go ahead and clone the repository into the user's home directory.
+
+```sh
+git clone https://github.com/PatrickSachs/helios
+cd helios
+```
+
+Now go ahead and configure your server using the "Getting Started" tutorial, but do not run it yet(no `npm run start`).
+Compile the server(AFTER adjusting the configuration files):
+
+```sh
+npm run build --prefix /home/helios/helios
+```
