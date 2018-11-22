@@ -77,6 +77,7 @@ Create a new user called "helios" and log into it.
 
 ```sh
 adduser helios
+su - helios
 ```
 
 Then go ahead and clone the repository into the user's home directory.
