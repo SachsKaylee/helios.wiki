@@ -69,7 +69,7 @@ processManagement:
 mkdir /home/db/mongodb
 ```
 
-Make sure the user db owns the directory on .conf file!
+Make sure the user db owns the directory & .conf file!
 
 ## Setting up Helios
 
