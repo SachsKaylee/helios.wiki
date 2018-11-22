@@ -10,7 +10,7 @@ Helios is written in JavaScript and runs best on Node.JS 10. Let's get started b
 curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
 sudo apt-get update
 sudo apt-get install -y nodejs
-setcap 'cap_net_bind_service=+ep' /usr/bin/node
+sudo setcap 'cap_net_bind_service=+ep' /usr/bin/node
 ```
 
 Helios uses MongoDB as its database. MongoDB is a powerful NoSQL database that supports advanced features like sharding and master/slave replication. For our purpose we will simply install an isolated local database.
