@@ -63,3 +63,9 @@ net:
 processManagement:
   timeZoneInfo: /usr/share/zoneinfo
 ```
+
+```sh
+mkdir /home/db/mongodb
+```
+
+Make sure the user db owns the directory on .conf file!
