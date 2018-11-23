@@ -26,3 +26,19 @@ Next go ahead, and open a command line in the helios-master folder by shift-righ
 npm i
 npm run build
 ```
+
+MongoDB has already been configured as a service during setup. However, we still need to create a service for Helios. The easiest way to do this is to download and run a tool called nssm from here: https://nssm.cc/download
+
+Extract it into the Helios installation directory and create a new file called "start.bat" in the helios install directory with the following content:
+
+```bat
+cd /d %~dp0
+npm run start
+```
+
+Now run the following command in the (hopefully still open!) command prompt:
+```cmd
+start ./nssm-2.24/win64/nssm.exe install helios
+```
+
+The the configuration window select the created start.bat as "Path" and the Helios install directory as "Working Directory"
