@@ -91,6 +91,7 @@ Now go ahead and configure your server using the "Getting Started" tutorial, but
 Compile the server(AFTER adjusting the configuration files):
 
 ```sh
+npm i --prefix /home/helios/helios
 npm run build --prefix /home/helios/helios
 ```
 
