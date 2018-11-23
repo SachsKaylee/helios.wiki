@@ -14,12 +14,15 @@ Helios uses MongoDB as its database. MongoDB is a powerful NoSQL database that s
 
 Head to https://www.mongodb.com/download-center/community and download the latest stable version 4. After the download has completed run the setup the the default "Complete" options.
 
-
-
-Download the latest stable version 4 of MongoDB and run the setup.
+## Setting up Helios
 
 Download Helios as a .zip file and extract it into an installation location of your choosing. Make sure that it is a location that can be written to. (Not `C:/Program Files/...`)
 
-Open the helios-master folder and adjust your configuration as described in the "Getting Started" guide, but do not run the start command in the command line.
+Open the helios-master folder and adjust your configuration as described in the "Getting Started" guide, but do not run the start command in the command line. You may wish to install Nodepad++ on the server since working with LF based files under Windows can be a bit... tricky.
 
-Next go ahead, and open a command line in the helios-master folder by shift-rightclicking in this folder and then select "Open Command Prompt here". Type `npm run build` and then press enter. You can close the console window once it has finished building. (Takes roughly two minutes on a decent server)
+Next go ahead, and open a command line in the helios-master folder by shift-rightclicking in this folder and then select "Open Command Prompt here". Run the following commands:
+
+```cmd
+npm i
+npm run build
+```
