@@ -42,3 +42,11 @@ start ./nssm-2.24/win64/nssm.exe install helios
 ```
 
 The the configuration window select the created start.bat as "Path" and the Helios install directory as "Working Directory"
+
+## Wrapping up
+
+Now let's put the whole thing and reboot the server to see how it fares!
+
+Instead of rebooting you can also enter the Services menu and start the "helios" Service manually, but if possible I'd recommend a restart to create a more realistic test scenario.
+
+Helios should now be up and running.
