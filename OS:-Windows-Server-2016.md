@@ -41,7 +41,7 @@ Now run the following command in the (hopefully still open!) command prompt:
 start ./nssm-2.24/win64/nssm.exe install helios
 ```
 
-The the configuration window select the created start.bat as "Path" and the Helios install directory as "Working Directory"
+In the configuration window select the created start.bat as "Path" and the Helios install directory as "Working Directory"
 
 ## Wrapping up
 
