@@ -55,7 +55,7 @@ Once we install the website you need some user account you can log into to get s
 ## maxPayloadSize
 
 ```js
-maxPayloadSize: client.maxAvatarSize + 100 * 1024
+maxPayloadSize: require("./client").maxAvatarSize + 100 * 1024
 ```
 
 Sounds super techy, but this is simply how large a single request to your website can be at maximum. By default this is set to 100KiB larger than the maximum size of the avatar. (Would be a bad idea to set it lower, for obvious reasons)
@@ -77,8 +77,8 @@ Awesome! (You can thank [Let's Encrypt](https://letsencrypt.org/) for free and a
 ```js
 certs: {
   allowUnsigned: true,
-  key: path.resolve(__dirname, "./key.pem"),
-  cert: path.resolve(__dirname, "./server.crt")
+  key: require("path").resolve(__dirname, "./key.pem"),
+  cert: require("path").resolve(__dirname, "./server.crt")
 }
 ```
 
@@ -113,7 +113,7 @@ You do not need to agree to this if you do not use `certs: "letsEncrypt"`.
 ## client
 
 ```js
-client
+client: require("./client")
 ```
 
 The server can also access the client configuration. However the client cannot access the server configuration, so all your secrets are safe with Helios. (This sounds rather creepy, I know.)
