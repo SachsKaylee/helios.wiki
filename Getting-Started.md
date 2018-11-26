@@ -49,13 +49,13 @@ This will compile Helios. This process can take several minutes on weaker machin
 Once this is done Helios and been fully compiled and is ready to run. Helios can now be started using the following command:
 
 ```
-$ sudo npm run start
+$ npm run start
 ```
 
 This command may take a few minutes on first startup. If you haven't already done so while compiling, this might be a good time to get a coffee.
 
-Keep in mind that if you use `certs: "letsEncrypt"` getting your SLL certificates may **take up to 15 minutes**. Also compiling the website can be a slow process on low GHz processors. This means that your first server startup may take a really long time.
+Keep in mind that if you use `certs: "letsEncrypt"` getting your SLL certificates may **take several minutes**. Also compiling the website can be a slow process on low GHz processors.
 
-Ideally, you will want to set this command up to be executed at system start/set Helios up as a service. This is done different on every system.
+Ideally, you will want to set this command up to be executed at system start/set Helios up as a service. This is done different on every system. The sidebar contains some guides for common sever operation systems.
 
 Helios is now up and running.
