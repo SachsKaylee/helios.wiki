@@ -102,3 +102,19 @@ postsPerAboutPage: 3
 ```
 
 The amount of latest posts that are displayed on each user's about page. If is typically not required to show a large amount of posts here since they only really serve as an excerpt of this user's content. But feel free to adjust this value to your liking.
+
+## hideLogInButton
+
+```js
+hideLogInButton: false
+```
+
+If set to true the "Log In" button in the upper right corner of the navigation will be hidden. This can be useful if you don't want to have any visual elements of the CMS itself in your UI. You can still access the log in form by manually navigating to the `/admin/account` page of your site.
+
+## defaultTags
+
+```js
+defaultTags: ["uncategorized"]
+```
+
+It is possible to add tags to a post for categorization. All tags listed here will be prefilled into the tag list when creating a new post. Feel free to add more tags or even set this value to `defaultTags: []` to disable tag prefilling entirely.
