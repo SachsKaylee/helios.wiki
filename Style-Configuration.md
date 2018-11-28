@@ -18,4 +18,4 @@ This will fire up [Visual Studio Code](https://code.visualstudio.com/) and let y
 
 The file itself uses the SASS syntax. SASS is a CSS language extension. Read more about SASS here: https://sass-lang.com/
 
-Helios is written in Bulam CSS framework and tries to adhere to its standard as much as it can. Thus overriding styles set for Bulma classes is the best way to go. You can find the Bulma documentation here: https://bulma.io/documentation/
+Helios is written in Bulma CSS framework and tries to adhere to its standard as much as it can. Thus overriding styles set for Bulma classes is the best way to go. You can find the Bulma documentation here: https://bulma.io/documentation/
