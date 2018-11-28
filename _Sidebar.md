@@ -2,6 +2,7 @@
 * Configuration
   * [[Client|Client-Configuration]]
   * [[Server|Server-Configuration]]
+  * [[Style|Style-Configuration]]
 * OS specific guides
   * Production
     * [[Ubuntu Server 18.04|OS:-Ubuntu-Server-18.04]]
