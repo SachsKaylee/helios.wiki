@@ -23,7 +23,7 @@ Why do we need the source code if we 'just' want to use Helios?_ Due to the way 
 
 Helios has two configuration files: The file for the server, and the file for the client(=browser). 
 
-Let's start with the [[client configuration|Client-Configuration]] since it's the flashier one. And once that's set up let's get into the meaty stuff and adjust the [[server configuration|Server-Configuration]].
+Let's start with the [[client configuration|Client-Configuration]] since it's the flashier one. And once that's set up let's get into the meaty stuff and adjust the [[server configuration|Server-Configuration]]. You'll also want to read the first few lines of the [[style configuration|Style-Configuration]].
 
 ## Done! How do I compile and start Helios?
 
