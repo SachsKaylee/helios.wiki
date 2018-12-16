@@ -44,7 +44,7 @@ Now we are ready to compile.
 $ npm run build
 ```
 
-This will compile Helios. This process can take several minutes on weaker machines.
+This will compile Helios into the `.helios` directory. This process can take several minutes on weaker machines.
 
 Once this is done Helios and been fully compiled and is ready to run. Helios can now be started using the following command:
 
