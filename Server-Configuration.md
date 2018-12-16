@@ -19,9 +19,9 @@ passwordSecret: "sol-invictus"
 
 The secret your users passwords will get encrypted with. Helios uses the sha256 Algorithm for encrypting user data.
 
-**Do not take this setting lightly**, change it to something seriously secure. You will never ever have to enter it anywhere(unless you update your Helios version), so you don't have make it very memorizable. **You cannot *ever* change this value without corrupting all user accounts.**
+**Do not take this setting lightly**, change it to something seriously secure. You will never have to enter it anywhere(unless you update your Helios version), so you don't have make it very memorizable. **You cannot *ever* change this value without corrupting all user accounts.**
 
-You are legally bound to protect your users data.
+Choosing a weak password might cause malicious actors to expose your user passwords in the event of a data breach.
 
 ## cookieSecret
 
@@ -33,13 +33,25 @@ This is the secret your users cookies will get encrypted with. Don't dare to use
 
 It may be a good idea to change this every month. However keep in mind that changing this secret will corrupt all active user sessions.
 
+Choosing a weak secret might cause malicious actors to hijack your user sessions.
+
+## subscriptionSecret
+
+```js
+subscriptionSecret: "winterborn"
+```
+
+This secret is used to encrypt user data if they subscribe to push notifications from your website. You will never have to enter it anywhere(unless you update your Helios version), so you don't have make it very memorizable. **You cannot *ever* change this value without corrupting all user subscriptions.**
+
+Choosing a weak secret might cause malicious actors to send push notifications to your users.
+
 ## webmasterMail
 
 ```js
 webmasterMail: "webmaster@example.com"
 ```
 
-Your E-Mail. **No, your E-Mail isn't my E-Mail**. You may not get a SSL certificate without a valid mail. This is also the mail people yell at if something broke.
+Your E-Mail. You will not get a SSL certificate without a valid mail and will be unable to send push notifications. This is also the mail people yell at if something broke.
 
 ## defaultUser
 
