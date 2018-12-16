@@ -118,3 +118,22 @@ defaultTags: ["uncategorized"]
 ```
 
 It is possible to add tags to a post for categorization. All tags listed here will be prefilled into the tag list when creating a new post. Feel free to add more tags or even set this value to `defaultTags: []` to disable tag prefilling entirely.
+
+## promptForNotificationsAfter
+
+```js
+promptForNotificationsAfter: 30000
+```
+
+You probably have seen almost every other website on the internet nagging you about how badly they want to send you notifications. Congratulations, your website will be one of them! With this setting you can tweak the milliseconds(yes, milliseconds, gotta get that timing right!) a user has to spend on your website after which they will be asked to enable notifications.
+
+Setting a too low value results in a poor user experience as they haven't actually consumed any content yet. A too high value might cause them to already be gone again before they see the notification.
+
+## promptForAddToHomeScreenAfter
+
+```js
+promptForAddToHomeScreenAfter: 10000
+```
+
+Users will also be asked to add the site to their home screen after a certain amount of time. Make sure to have some time in between the notification prompt and this one or you might overwhelm them with prompts.
+
