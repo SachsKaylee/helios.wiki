@@ -21,3 +21,5 @@ The file itself uses the SASS syntax. SASS is a CSS language extension. Read mor
 Helios is written in Bulma CSS framework and tries to adhere to its standard as much as it can. Thus overriding styles set for Bulma classes is the best way to go. You can find the Bulma documentation here: https://bulma.io/documentation/
 
 The `!important` keyword can be a very useful tool to enforce the usage of the styles set by your SASS file.
+
+If absolutely want to use CSS you can convert your CSS to SASS using this tool: http://css2sass.herokuapp.com/
