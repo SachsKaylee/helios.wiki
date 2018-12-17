@@ -12,7 +12,7 @@ Open Internet Explorer, go to https://nodejs.org/ and download version 10 of nod
 
 Helios uses MongoDB as its database. MongoDB is a powerful NoSQL database that supports advanced features like sharding and master/slave replication. For our purpose we will simply install an isolated local database.
 
-Head to https://www.mongodb.com/download-center/community and download the latest stable version 4. After the download has completed run the setup the the default "Complete" options.
+Head to https://www.mongodb.com/download-center/community and download the latest stable version 4. After the download has completed run the setup using the default "Complete" options.
 
 ## Setting up Helios
 
