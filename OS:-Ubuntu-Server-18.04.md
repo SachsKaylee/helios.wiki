@@ -95,7 +95,7 @@ npm i --prefix /home/helios/helios
 npm run build --prefix /home/helios/helios
 ```
 
-Now we have to setup it Helios to automatically run on startup and automatically restart should it be daring enough to crash.
+Now we have to setup Helios to automatically run on startup and automatically restart should it be daring enough to crash.
 
 To do this log back into the root account and follow these steps:
 
