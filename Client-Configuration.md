@@ -27,6 +27,8 @@ description: "A minimalistic CMS using Node.js and React."
 
 Since I told you to keep it short on the title, this is where you can go wild(Well, not too wild, try not to go over 250 characters). Tell a story what your website is about.
 
+This will be displayed in search results, social shares and the footer of your website.
+
 ## topics
 
 ```js
@@ -136,4 +138,12 @@ promptForAddToHomeScreenAfter: 10000
 ```
 
 Users will also be asked to add the site to their home screen after a certain amount of time. Make sure to have some time in between the notification prompt and this one or you might overwhelm them with prompts.
+
+## branding
+
+```js
+branding: true
+```
+
+Add the "powered by Helios" branding. I'd really appreaciate if you'd leave it in. It does not make you website look less professional and helps me grow Helios.
 
