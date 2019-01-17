@@ -145,5 +145,5 @@ Users will also be asked to add the site to their home screen after a certain am
 branding: true
 ```
 
-Add the "powered by Helios" branding. I'd really appreaciate if you'd leave it in. It does not make you website look less professional and helps me grow Helios.
+Adds the "powered by Helios" branding. I'd really appreaciate if you'd leave it in. It does not make your website look less professional and helps me grow Helios.
 
