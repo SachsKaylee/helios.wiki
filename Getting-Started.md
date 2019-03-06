@@ -1,8 +1,7 @@
 # Okay, how do I get started with Helios?
 
 Alright. Before we get started just make sure to have [`git`](https://git-scm.com/), [`node.js`](https://nodejs.org/en/) and [[MongoDB|https://www.mongodb.com/]] installed.
-Having [Visual Studio Code](https://code.visualstudio.com/) installed also helps, but feel free to use your own Text Editor.
-If you are on Windows, make sure to also add them to your `PATH`.
+If you are on Windows, make sure to also manually add them to your `PATH`.
 
 We need git to clone this repository and node.js to actually run the Helios server, since it's written in JavaScript. MongoDB is the database used by Helios.
 
