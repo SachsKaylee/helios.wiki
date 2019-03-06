@@ -2,7 +2,7 @@
 
 ## Is there a demo? I'd like to see Helios before installing it on my hardware.
 
-Certainly. My website [https://patrick-sachs.de/](https://patrick-sachs.de/) is powered by Helios. Feel free to click around a bit!
+Certainly. My website [https://patrick-sachs.dev/](https://patrick-sachs.de/) is powered by Helios. Feel free to click around a bit!
 
 ## What is this wiki about?
 
