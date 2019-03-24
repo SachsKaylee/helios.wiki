@@ -1,5 +1,7 @@
 # Welcome to the **Helios** wiki!
 
+This wiki is for version 0.2.0 of Helios. This version is outdated and the instructions **no longer apply**. The wiki will be updated once the 1.0 release hits.
+
 ## Is there a demo? I'd like to see Helios before installing it on my hardware.
 
 Certainly. My website [https://patrick-sachs.dev/](https://patrick-sachs.de/) is powered by Helios. Feel free to click around a bit!
